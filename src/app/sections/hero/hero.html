@@ -1,0 +1,49 @@
+<section class="min-h-screen bg-slate-950 px-6 py-4 text-white">
+  <div class="mx-auto max-w-6xl">
+    <!-- TOP BAR -->
+    <div class="mb-20 flex items-center justify-end">
+      <button
+        (click)="language = language === 'en' ? 'de' : 'en'"
+        class="rounded-lg border border-slate-700 px-4 py-2 text-sm font-medium text-slate-300 transition hover:border-blue-400 hover:text-blue-400"
+      >
+        {{ language === 'en' ? 'DE' : 'EN' }}
+      </button>
+    </div>
+
+    <!-- HERO CONTENT -->
+    <div class="flex flex-col items-start justify-center gap-8">
+      <p
+        class="rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-2 text-sm font-medium text-blue-300"
+      >
+        {{ hero.badge }}
+      </p>
+
+      <div class="max-w-4xl">
+        <h1 class="text-4xl font-bold tracking-tight md:text-6xl">
+          {{ hero.title }}
+          <span class="text-blue-400">{{ hero.highlight }}</span>
+        </h1>
+
+        <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+          {{ hero.subtitle }}
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-4">
+        <a
+          href="#projects"
+          class="rounded-xl bg-blue-500 px-6 py-3 font-semibold text-white transition hover:bg-blue-400"
+        >
+          {{ hero.primaryButton }}
+        </a>
+
+        <a
+          href="#contact"
+          class="rounded-xl border border-slate-700 px-6 py-3 font-semibold text-slate-200 transition hover:border-blue-400 hover:text-blue-300"
+        >
+          {{ hero.secondaryButton }}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
